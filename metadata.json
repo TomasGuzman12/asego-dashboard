@@ -1,0 +1,7 @@
+{
+  "name": "InsureFlow Producer Dashboard",
+  "description": "A professional SaaS platform for individual insurance producers to manage clients, policies, and conversations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
